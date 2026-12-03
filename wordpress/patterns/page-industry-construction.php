@@ -5,7 +5,7 @@
  * Categories: cc-page-starters
  * Block Types: core/post-content
  * Post Types: page
- * Description: Construction and trades landing page with an illustrated ledger hero, budget-schedule-risk features, plan fit, client stories, FAQ and consultation form.
+ * Description: Construction and trades landing page with an photographic hero, budget-schedule-risk features, plan fit, client stories, FAQ and consultation form.
  * Keywords: construction, contractors, industry, landing page, full page
  * Viewport Width: 1400
  *
@@ -21,6 +21,8 @@ $cc_industry = array(
 		'trust'   => __( 'For general contractors, specialty trades, remodelers and artisans. Most construction clients are up and running in a couple of weeks.', 'cc-modern' ),
 		'image'   => 'industry-construction.svg',
 		'alt'     => '',
+		'photo'     => 'industry-construction-office.jpg',
+		'photo_alt' => __( 'A construction project manager reviewing job cost records on a laptop in a site office with blueprints and a hard hat', 'cc-modern' ),
 	),
 	'trust'    => array(
 		__( 'Trusted by contractors and artisans across the U.S.', 'cc-modern' ),
