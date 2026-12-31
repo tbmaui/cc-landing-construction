@@ -1,5 +1,7 @@
 # Complete Controller ? Construction
 
+> **New page design, v2.0.0 (Dec 31, 2026).** The current Construction & Artisans page is the new design in [`html-v2/`](html-v2/). It is plain HTML with its own HubSpot quote form, and `html-v2/README.md` explains how to install it. Download it as `cc-construction-landing-page-html.zip` from the [latest release](https://github.com/tbmaui/cc-landing-construction/releases/latest). The page is maintained in Lovable (source repository `tbmaui/craft-trust-quote-studio`, private). Everything below this note describes the previous December design (v1.x), kept for reference.
+
 [View page in your browser](https://tbmaui.github.io/cc-landing-construction/)
 
 Open the link above to see the styled HTML page with its bundled fonts and images. No download or HTML viewer is needed.
